@@ -28,3 +28,9 @@ AuthorizedKeysFile      .ssh/authorized_keys
 ```
 sudo service sshd restart
 ```
+
+### 相关文件权限
+- .ssh 700
+- .ssh/config 644
+- .ssh/authorized_keys 600
+- 

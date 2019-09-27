@@ -1,3 +1,8 @@
+### 生成密钥对
+```
+ssh-keygen -t rsa -C "your_email@example.com"
+```
+
 ### 公钥配置
 ```bash
 # 粘贴公钥

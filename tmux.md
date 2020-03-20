@@ -1,3 +1,9 @@
+# centos 安装 2.8 版本
+> https://gist.github.com/pokev25/4b9516d32f4021d945a140df09bf1fde
+```bash
+sh -c "$(curl -fsSL https://gist.github.com/pokev25/4b9516d32f4021d945a140df09bf1fde/raw/d7b391ab715890ab8312c8b2c59798e3b0852645/install-tmux.sh)"
+```
+
 # 鼠标模式
 ```
 # 鼠标支持
